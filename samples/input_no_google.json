@@ -1,0 +1,17 @@
+{
+  "depart_time": "17:00",
+  "depot": {"location": {"lat": 35.0, "lng": 139.0}},
+  "children": [
+    {"id": "c1", "name": "児童1", "location": {"lat": 35.1, "lng": 139.1}, "deadline": "17:50"},
+    {"id": "c2", "name": "児童2", "location": {"lat": 35.2, "lng": 139.2}}
+  ],
+  "vehicles": [
+    {"id": "freed", "name": "フリード", "capacity": 2, "enabled": true},
+    {"id": "roox", "name": "ルークス", "capacity": 2, "enabled": true}
+  ],
+  "time_matrix_minutes": [
+    [0, 12, 18],
+    [12, 0, 10],
+    [18, 10, 0]
+  ]
+}

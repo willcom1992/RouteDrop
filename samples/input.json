@@ -1,0 +1,19 @@
+{
+  "depart_time": "17:00",
+  "depot": {"address": "埼玉県川越市幸町１５−７"},
+  "children": [
+    {"id": "c1", "name": "児童1", "address": "埼玉県川越市南大塚３丁目２−１８", "deadline": "18:00"},
+    {"id": "c2", "name": "児童2", "address": "埼玉県川越市砂新田１丁目１６−１", "deadline": "18:00"},
+    {"id": "c3", "name": "児童3", "address": "埼玉県川越市富士見町４−１", "deadline": "17:30"},
+    {"id": "c4", "name": "児童4", "address": "埼玉県川越市笠幡１７７"},
+    {"id": "c5", "name": "児童5", "address": "埼玉県川越市砂新田５８", "deadline": "18:00"},
+    {"id": "c6", "name": "児童6", "address": "埼玉県川越市古谷上５４６５"},
+    {"id": "c7", "name": "児童7", "address": "埼玉県川越市諏訪町１２−３", "deadline": "17:45"}
+  ],
+  "vehicles": [
+    {"id": "freed", "name": "フリード", "capacity": 4, "enabled": true},
+    {"id": "roox", "name": "ルークス", "capacity": 4, "enabled": true},
+    {"id": "note", "name": "ノート", "capacity": 4, "enabled": true},
+    {"id": "leaf", "name": "リーフ", "capacity": 4, "enabled": true}
+  ]
+}

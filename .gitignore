@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.cache/
+.env
+.vscode/
+
+# packaging/build artifacts
+*.egg-info/
+build/
+dist/
