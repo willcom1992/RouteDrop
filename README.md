@@ -1,4 +1,4 @@
-# 送迎方法自動生成ツール
+# 送迎ルート自動生成ツール
 
 Google Maps Platform（Geocoding / Distance Matrix）と OR-Tools（VRPTW）で、送迎ルートを自動生成します。
 
